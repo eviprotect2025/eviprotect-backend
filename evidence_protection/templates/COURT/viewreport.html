@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>view report</h1>
+    <br>
+    <br>
+    <br>
+    <table border="1"><th>type of crime</th>
+            <th>crime no</th>
+            <th>victim</th>
+            <th>status</th>
+            <th>aquest</th>
+            <th>investigator</th>
+            <th>report</th>
+        </tr>
+    <tr>
+         {% for i in viewcrime %}
+     <td>{{i.typeofcrime}}</td>
+     <td>{{i.crimeno}}</td>
+     <td>{{i.victim}}</td>
+     <td>{{i.status}}</td>
+     <td>{{i.aquist}}</td>
+     <td>{{i.investigator}}</td>
+     <td><a href="{{i.report.url}}"download>report</a></td>
+             
+        
+
+    </tr>
+    {% endfor %}
+        
+
+
+    </table>
+
+    
+</body>
+</html>

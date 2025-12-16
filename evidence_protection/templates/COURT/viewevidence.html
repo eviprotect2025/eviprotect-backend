@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>view evidence</h1>
+    <table border="1">
+        <tr>
+            <th>
+                crime no
+            </th>
+            <th>type of crime</th>
+            <th>evidence</th>
+            <th>aquest</th>
+            <th>victim</th>
+            <th>view evidence</th>
+            <th>         </th>
+        
+        </tr>
+
+        {% for i in court %}
+        <tr><td>{{i.crime}}</td>
+     <td>{{i.email}}</td>
+     <td>{{i.phoneno}}</td>
+     <td>{{i.address}}</td>
+
+        <td><button>request</button></td>
+<td></td>
+</tr>
+    </table>
+    
+</body>
+</html>

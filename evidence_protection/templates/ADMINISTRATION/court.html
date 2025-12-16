@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><center>
+    <h1> court view</h1>
+    <br>
+    <br>
+    <br>
+    <table border ="1">
+        <tr>
+            <th>
+                name
+            </th>
+            <th>email</th>
+            <th>
+                phone
+            </th>
+            <th>address</th>
+            <th>Action</th>
+        </tr>
+        {% for i in court %}
+        <tr>
+     <td>{{i.name}}</td>
+     <td>{{i.email}}</td>
+     <td>{{i.phoneno}}</td>
+     <td>{{i.address}}</td>
+            
+            <td>
+                {% if i.LOGINID.usertype == "pending" %}
+                <a href="/accpectcourt/{{i.id}}"><button> accept</button></a>
+                 <a href="/rejectedcourt/{{i.id}}"><button>reject</button></a>
+                 {%  elif i.LOGINID.usertype == "rejected" %}
+                <a href="/accpectcourt/{{i.id}}"><button>accept</button></a>
+
+
+                {% else %}
+                 <a href="/rejectedcourt/{{i.id}}"><button>reject</button></a>
+
+
+                 {% endif %}
+                </td>
+
+
+        </tr>
+        {% endfor %}
+    </table>
+</center>
+    
+</body>
+</html>
